@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project:Gaia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script type="module" src="index-load-listings.js"></script>
+    <script type="module" src="search-items.js"></script>
+    <script type="module" src="loginHandler.js"></script>
+    <script type="module" src="featured-items.js"></script>
+    
+</head>
+<body class="bg-grey-100 pt-16">
+<!-- Fixed Header -->
+<header class="bg-white fixed top-0 left-0 w-full z-10 shadow-md">
+  <nav class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <!-- Logo Section (Centered & Responsive) -->
+      <div class="flex-1 flex items-center justify-center sm:justify-center">
+        <div class="flex-shrink-0 flex items-center"></div>
+          <h3 class="text-black text-xl font-bold">Project:Gaia</h3>
+        </div>
+      </div>
+
+      <!-- Hamburger Menu Button -->
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
+          <span class="sr-only">Open main menu</span>
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Navigation Links -->
+      <div id="mobile-menu" class="hidden sm:flex sm:ml-6 sm:block absolute left-0 top-0 h-full items-center">
+        <div class="flex flex-col sm:flex-row sm:space-x-1 h-full items-center">
+          <a href="#intro" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Home</a>
+          <a href="#browse" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Browse</a> 
+          <a href="#how-it-works" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">How It Works</a> 
+          <a href="/project_gaia1/src/registration/register.html" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Register</a> 
+        </div>
+      </div>
+      <!-- Header Login Button (Right Side) -->
+      <div class="hidden sm:flex items-center absolute right-1 top-0 h-full pr-4">
+        <a 
+          href="#" 
+          id="login"
+          class=" hover:bg-gray-700 text-black px-8 py-3 rounded-md text-sm font-medium transition"
+        >
+          Login
+        </a>
+      </div>
+
+      
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Dropdown -->
+  <div id="mobile-menu-dropdown" class="hidden sm:hidden bg-gray-800">
+    <a href="#intro" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Home</a>
+          <a href="#browse" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Browse</a> 
+    <a href="#how-it-works" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Home</a>
+          <a href="/project_gaia1/src/registration/register.html" class="rounded-md px-3 py-2 text-xs font-medium hover:bg-gray-700 text-black hover:text-black">Browse</a> 
+</header>
+
+<script>
+  // filepath: /workspaces/project_gaia1/src/buyer-side/buyer-login.js
+  document.getElementById('mobile-menu-button').addEventListener('click', () => {
+    const mobileMenu = document.getElementById('mobile-menu-dropdown');
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+<div class=" rounded-md w-full h-full flex items-center justify-center mb-48 bg-gray-300 shadow-lg" id="intro">
+  <div class="flex w-full h-full">
+    <div class="flex flex-col justify-center flex-1">
+      <h1 class="text-4xl font-bold text-center text-gray-800">
+        Rent Formal & <br> Traditional Wear in <span class=" bg-red-500 opacity-80 rounded-md">Minutes </span>
+      </h1>
+      <div class="flex justify-center mt-4 gap-2">
+        <a href="/home.html" class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Browse Rentals</a>
+        <a href="/project_gaia1/src/seller-side/seller-login.html" class="bg-gray-800 text-white px-4 py-2 rounded-md hover:bg-gray-900 transition">List Item</a>
+      </div>
+      <div class="flex items-center justify-center flex-1 sm:hidden">
+        <div class="w-full h-full  rounded-md flex items-center justify-center">
+          <img src="/images/herosection.png" alt="Sample" class="w-full h-full object-cover rounded-md sm:pt-16" />
+        </div>
+    </div>
+    </div>
+    <div class="flex items-center justify-center flex-1 hidden sm:flex">
+      <div class="w-full h-full  rounded-md flex items-center justify-center">
+        <img src="/images/herosection.png" alt="Sample" class="w-full h-full object-cover rounded-md sm:pt-16" />
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto mt-12" id="browse">
+  <!-- Formal Wear -->
+  <div class="relative rounded-xl overflow-hidden shadow-lg">
+    <img src="/images/FormalWear.png" alt="Formal Wear" class="w-full h-64 object-cover bg-gray-100">
+    <div class="absolute bottom-0 left-0 w-full bg-white bg-opacity-40 px-4 py-2 flex flex-col rounded-tr-xl hover:bg-opacity-65 transition-opacity duration-1000 ease-in">
+      <span class="text-lg font-semibold text-gray-900">Formal Wear</span>
+      <p class="text-sm text-gray-900 mt-1">Timeless suits, gowns, and tuxedos for graduations, galas, and special nights.</p>
+      <div class="flex justify-end mt-2">
+        <a href="/project_gaia1/src/buyer-side/rent-formal.html" class="text-red-600 font-semibold flex items-center hover:underline">
+          Rent Now
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Traditional & Cultural Wear -->
+   <div class="relative rounded-xl overflow-hidden shadow-lg">
+    <img src="/images/barong2.png" alt="TradWear" class="w-full h-64 object-cover bg-yellow-50">
+    <div class="absolute bottom-0 left-0 w-full bg-white bg-opacity-40 px-4 py-2 flex flex-col rounded-tr-xl hover:bg-opacity-65 transition-opacity duration-1000 ease-in">
+      <span class="text-lg font-semibold text-gray-900">Cultural Wear</span>
+      <p class="text-sm text-gray-900 mt-1">Celebrate heritage with barongs, ternos, and regional attire authentic and event-ready.</p>
+      <div class="flex justify-end mt-2">
+        <a href="/project_gaia1/src/buyer-side/rent-formal.html" class="text-red-600 font-semibold flex items-center hover:underline">
+          Rent Now
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Themed & Specialty Wear -->
+   <div class="relative rounded-xl overflow-hidden shadow-lg">
+    <img src="/images/specialty1.png" alt="Specialty Wear" class="w-full h-64 object-cover bg-red-100">
+    <div class="absolute bottom-0 left-0 w-full bg-white bg-opacity-40 px-4 py-2 flex flex-col rounded-tr-xl hover:bg-opacity-65 transition-opacity duration-1000 ease-in">
+      <span class="text-lg font-semibold text-gray-900">Specialty Wear</span>
+      <p class="text-sm text-gray-900 mt-1">Rent themed, cosplay, or standout pieces for unique events.</p>
+      <div class="flex justify-end mt-2">
+        <a href="/project_gaia1/src/buyer-side/rent-formal.html" class="text-red-600 font-semibold flex items-center hover:underline">
+          Rent Now
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Weddings & Entourage -->
+  <div class="relative rounded-xl overflow-hidden shadow-lg">
+    <img src="/images/wedding1.png" alt="Wedding Wear" class="w-full h-64 object-cover bg-gray-50">
+    <div class="absolute bottom-0 left-0 w-full bg-white bg-opacity-40 px-4 py-2 flex flex-col rounded-tr-xl hover:bg-opacity-65 transition-opacity duration-1000 ease-in">
+      <span class="text-lg font-semibold text-gray-900">Wedding Wear</span>
+      <p class="text-sm text-gray-900 mt-1">Curated gowns and suits for the big day — all in one place.</p>
+      <div class="flex justify-end mt-2">
+        <a href="/project_gaia1/src/buyer-side/rent-formal.html" class="text-red-600 font-semibold flex items-center hover:underline">
+          Rent Now
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-7xl mx-auto mt-16 mb-8 px-4">
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-3xl font-bold text-gray-900">FEATURED ITEMS</h2>
+    <a href="#" class="flex items-center text-gray-700 hover:text-blue-600 font-medium text-lg">
+      See All
+      <button class="ml-2 bg-red-500 text-white rounded-full w-8 h-8 flex items-center justify-center">
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </a>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="featured-items">
+    
+    
+    
+   
+  </div>
+</div>
+
+<!-- HOW IT WORKS Section -->
+<div class="max-w-7xl mx-auto mt-20 mb-12 px-4"id="how-it-works" >
+  <div class="flex items-center justify-between mb-8">
+    <h2 class="text-3xl font-bold text-gray-900">HOW IT WORKS</h2>
+    <a href="#" class="flex items-center text-gray-700 hover:text-red-500 font-medium text-base">
+      Rent Now
+      <button class="ml-2 bg-red-500 text-white rounded-full w-8 h-8 flex items-center justify-center">
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </a>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Step 1 -->
+    <div class="bg-white rounded-xl shadow-md p-8 flex flex-col">
+      <span class="text-5xl font-extrabold text-red-500 mb-2">01</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">Browse &amp; Discover</h3>
+      <p class="text-gray-600 text-sm">
+        Explore a curated collection of formal, cultural, specialty, and wedding wear — all in one place.
+      </p>
+    </div>
+    <!-- Step 2 -->
+    <div class="bg-white rounded-xl shadow-md p-8 flex flex-col">
+      <span class="text-5xl font-extrabold text-red-500 mb-2">02</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">Book with Ease</h3>
+      <p class="text-gray-600 text-sm">
+        Choose your dates, check availability, and reserve your outfit instantly.
+      </p>
+    </div>
+    <!-- Step 3 -->
+    <div class="bg-white rounded-xl shadow-md p-8 flex flex-col">
+      <span class="text-5xl font-extrabold text-red-500 mb-2">03</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">Wear &amp; Return</h3>
+      <p class="text-gray-600 text-sm">
+        Pick it up or have it delivered. Look your best, then return hassle-free.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-7xl mx-auto mt-20 mb-12 px-4 flex flex-col md:flex-row gap-12 items-start">
+  <!-- Left Side: Title & Description -->
+  <div class="md:w-1/2">
+    <h2 class="text-4xl font-bold text-gray-900 mb-2">WHY CHOOSE <span class="text-red-500">PROJECT GAIA?</span></h2>
+    <p class="text-gray-700 mt-4">
+      Project GAIA simplifies the way Baguio rents.<br>
+      We’re building a trusted space where style meets convenience — digitizing the city’s fragmented rental scene and bringing formal, cultural, and specialty wear to your fingertips.
+    </p>
+  </div>
+  <!-- Right Side: Features List -->
+  <div class="md:w-1/2 flex flex-col gap-8">
+    <!-- Feature 1 -->
+    <div class="flex items-start gap-4">
+      <div class="bg-red-500 text-white rounded-lg w-10 h-10 flex items-center justify-center mt-1">
+        <i class="fa-solid fa-check text-xl"></i>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-gray-900">Curated for Style &amp; Occasion</h3>
+        <p class="text-gray-600 text-sm">
+          Every piece is selected with intention — from sleek tuxedos to heritage garments — so you can rent confidently for any event, big or small.
+        </p>
+      </div>
+    </div>
+    <!-- Feature 2 -->
+    <div class="flex items-start gap-4">
+      <div class="bg-red-500 text-white rounded-lg w-10 h-10 flex items-center justify-center mt-1">
+        <i class="fa-solid fa-check text-xl"></i>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-gray-900">Affordable. Flexible. Smart.</h3>
+        <p class="text-gray-600 text-sm">
+          Why buy when you can rent smarter? Save money, skip the hassle, and access quality outfits exactly when you need them.
+        </p>
+      </div>
+    </div>
+    <!-- Feature 3 -->
+    <div class="flex items-start gap-4">
+      <div class="bg-red-500 text-white rounded-lg w-12 h-10 flex items-center justify-center mt-1">
+        <i class="fa-solid fa-check text-xl"></i>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-gray-900">Rooted in the Local Community</h3>
+        <p class="text-gray-600 text-sm">
+          We spotlight Baguio’s rental owners and tailors, empowering local fashion and making their collections visible, bookable, and accessible — all in one place.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="max-w-7xl mx-auto mt-20 mb-12 px-4">
+  <h2 class="text-4xl font-bold text-gray-900 mb-2">
+    HEAR FROM OUR <span class="relative inline-block">
+      <span class="bg-red-500 bg-opacity-60 px-1">CUSTOMERS</span>
+    </span>
+  </h2>
+  <p class="text-gray-500 mb-6">
+    Real people. Real events. Real stories.<br>
+    Discover how Project GAIA helped Baguio locals show up in style — without the stress or the splurge.
+  </p>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Testimonial 1 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“Ang dali maghanap ng gown! I booked mine in just 5 minutes!”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user1.jpg" alt="Juan Dela Cruz" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Juan Dela Cruz</span>
+      </div>
+    </div>
+    <!-- Testimonial 2 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“Saved me so much time and money — no need to go shop to shop.”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user2.jpg" alt="Maria Lopez" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Maria Lopez</span>
+      </div>
+    </div>
+    <!-- Testimonial 3 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“Super smooth ng process. Parang online shopping, pero rentals!”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user3.jpg" alt="Andrea Santos" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Andrea Santos</span>
+      </div>
+    </div>
+    <!-- Testimonial 4 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“Hindi ko akalain na may ganito sa Baguio. Sulit!”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user4.jpg" alt="Mark Reyes" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Mark Reyes</span>
+      </div>
+    </div>
+    <!-- Testimonial 5 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“GAIA helped me find the perfect Barong for my brother’s wedding.”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user5.jpg" alt="Liza Ramos" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Liza Ramos</span>
+      </div>
+    </div>
+    <!-- Testimonial 6 -->
+    <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+      <div class="flex items-center mb-2">
+        <span class="text-yellow-400">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+      </div>
+      <p class="text-gray-800 mb-4">“Affordable, hassle-free, at ang daming choices!”</p>
+      <div class="flex items-center mt-auto pt-2">
+        <img src="/images/user6.jpg" alt="Paolo Mendoza" class="w-10 h-10 rounded-full mr-3 object-cover border-2 border-gray-200">
+        <span class="font-semibold text-gray-900">Paolo Mendoza</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="max-w-7xl mx-auto mt-20 mb-12 px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+  <!-- For Renters -->
+  <div class="relative rounded-xl overflow-hidden shadow-lg border-2 border-blue-400 bg-white">
+    <img src="/images/renter_splash.jpg" alt="For Renters" class="w-full h-72 object-cover opacity-80">
+    <div class="absolute inset-0 flex flex-col items-center justify-center bg-black bg-opacity-40">
+      <h3 class="text-3xl font-bold text-white mb-2">For Renters</h3>
+      <p class="text-white text-base mb-6 text-center max-w-xs">Find the perfect outfit for any occasion.</p>
+      <a href="/project_gaia1/src/buyer-side/howitworks.html" class="bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-md font-semibold transition">Browse Listings</a>
+    </div>
+  </div>
+  <!-- For Rentees -->
+  <div class="relative rounded-xl overflow-hidden shadow-lg border-2 border-pink-300 bg-white">
+    <img src="/images/rentee_splash.jpg" alt="For Rentees" class="w-full h-72 object-cover opacity-70">
+    <div class="absolute inset-0 flex flex-col items-center justify-center bg-white bg-opacity-40">
+      <h3 class="text-3xl font-bold text-black mb-2">For Rentees</h3>
+      <p class="text-black text-base mb-6 text-center max-w-xs">Turn your wardrobe into extra income.</p>
+      <a href="/project_gaia1/src/registration/register.html" class="bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-md font-semibold transition">List your Item</a>
+    </div>
+  </div>
+</div>
+
+<!-- Custom Footer Section -->
+<div class="w-full border-t border-gray-200 mt-20">
+  <footer class="max-w-7xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between">
+    <!-- Left: Navigation Links -->
+    <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+      <a href="#" class="text-sm text-gray-700 hover:underline mb-2 md:mb-0">Home</a>
+      <a href="#" class="text-sm text-gray-700 hover:underline mb-2 md:mb-0">Browse</a>
+      <a href="#" class="text-sm text-gray-700 hover:underline mb-2 md:mb-0">How it Works</a>
+      <a href="#" class="text-sm text-gray-700 hover:underline">For Owners</a>
+    </div>
+    <!-- Center: Logo/Brand -->
+    <div class="my-4 md:my-0">
+      <span class="font-semibold text-black text-base tracking-wide">PROJECT GAIA</span>
+    </div>
+    <!-- Right: Social Icons -->
+    <div class="flex space-x-4">
+      <a href="#" aria-label="Facebook" class="text-black hover:text-blue-600 text-xl">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="#" aria-label="Instagram" class="text-black hover:text-pink-500 text-xl">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="#" aria-label="Email" class="text-black hover:text-red-500 text-xl">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </footer>
+  <div class="text-center text-xs text-gray-500 py-4">
+    © 2025 Project GAIA. All rights reserved.
+  </div>
+</div>
+</div>
+</body>
+</html>
+
